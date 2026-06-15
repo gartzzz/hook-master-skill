@@ -1,0 +1,18 @@
+# The full extracted text / source PDF of the $100M Hooks playbook is under
+# copyright (Acquisition.com LLC) — never commit it to the public repo.
+source/
+*.pdf
+hooks.txt
+
+# macOS
+.DS_Store
+
+# Logs and temp files
+*.log
+*.tmp
+*~
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
